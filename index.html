@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <!-- Podrška za naša slova (č, ć, ž, š, đ) -->
+  <meta charset="UTF-8">
+  <!-- Prilagođavanje prikaza na ekranu telefona (320px i više) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mirza Bijelonja | Lični portfolio</title>
+  <!-- Povezivanje jednog zajedničkog CSS fajla za sve stranice -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Zaglavlje stranice sa imenom i navigacijom -->
+  <header class="glavno-zaglavlje">
+    <div class="zaglavlje-unutrasnje">
+      <a href="index.html" class="logo-link">Mirza Bijelonja</a>
+      <nav aria-label="Glavna navigacija">
+        <ul class="nav-lista">
+          <!-- Klasa 'aktivna' označava stranicu na kojoj se trenutno nalazimo -->
+          <li><a href="index.html" class="nav-link aktivna" aria-current="page">O meni</a></li>
+          <li><a href="projekti.html" class="nav-link">Projekti i blog</a></li>
+          <li><a href="kontakt.html" class="nav-link">Kontakt i raspored</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Glavni sadržaj stranice -->
+  <main class="glavni-sadrzaj">
+
+    <!-- Uvodna kartica sa predstavljanjem u 3 pasusa i dugmadima -->
+    <section class="uvod-kartica">
+      <!-- Jedan glavni h1 naslov na stranici -->
+      <h1>Zdravo, ja sam Mirza Bijelonja</h1>
+      <p class="podnaslov">Student PMF-a u Sarajevu • Tehnička podrška (Arena Sport) • Rukovodilac kotlovničkog postrojenja</p>
+
+      <!-- Predstavljanje (3 pasusa: ko sam, čime se bavim, šta tražim) -->
+      <p>
+        Zovem se Mirza Bijelonja i dolazim iz Sarajeva, gdje trenutno studiram na Prirodno-matematičkom fakultetu Univerziteta u Sarajevu (PMF UNSA). Kroz studij gradim temelje iz matematike i kompjuterskih nauka, a najviše me zanima kako logiku iz programiranja pretvoriti u konkretne, funkcionalne aplikacije i igre.
+      </p>
+      <p>
+        Pored fakulteta, radim u Arena Sportu kao tehnička podrška zadužena za grafike u toku utakmica uživo, gdje sam naučio koliko su tačnost, brzina i smirenost važni pod pritiskom. Također sam naknadno završio školu i pohađam obuku za rukovodioca kotlovničkog postrojenja, jer cijenim praktična tehnička znanja koja se direktno primjenjuju u realnom okruženju.
+      </p>
+      <p>
+        U programiranju sam savladao složenije koncepte u jeziku C++ (poput klasa i objektno-orijentisane organizacije koda) kroz izradu igara kao što su Šah, XOX, Tetris i Minesweeper, te korisne osnove Pythona za praktične zadatke. Trenutno tražim prilike za dalje usavršavanje, praksu ili juniorske projekte u kojima mogu spojiti analitički pristup, tehničku podršku i razvoj softvera.
+      </p>
+
+      <!-- Dugmad za prelazak na druge stranice i slanje e-maila -->
+      <div class="dugmad-grupa">
+        <a href="projekti.html" class="dugme dugme-primarno">Pogledaj moje projekte</a>
+        <a href="kontakt.html" class="dugme dugme-sekundarno">Raspored i kontakt forma</a>
+        <a href="mailto:mirza.bijelonja@student.pmf.unsa.ba" class="dugme dugme-sekundarno">Pošalji e-mail</a>
+      </div>
+    </section>
+
+    <!-- Dodatak 1: Tri kartice brzog pregleda iskustva -->
+    <section class="sekcija">
+      <h2>Ukratko o mom iskustvu</h2>
+      <div class="istaknuto-mreza">
+        <article class="info-kartica">
+          <h3>Programiranje (C++ i Python)</h3>
+          <p>Izrada logičkih igara pomoću klasa u C++ (Šah, Tetris, XOX, Minesweeper) i pisanje praktičnih skripti u Pythonu.</p>
+        </article>
+        <article class="info-kartica">
+          <h3>Arena Sport — Tehnička podrška</h3>
+          <p>Upravljanje i provjera televizijskih grafika u realnom vremenu tokom sportskih prenosa uživo.</p>
+        </article>
+        <article class="info-kartica">
+          <h3>PMF UNSA i energetika</h3>
+          <p>Studij matematičkih i kompjuterskih nauka uz završenu školu i obuku za rukovodioca kotlovničkog postrojenja.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Dodatak 2: FAQ sekcija (čisti HTML details/summary bez JavaScripta) -->
+    <section class="sekcija">
+      <h2>Česta pitanja (FAQ)</h2>
+      <details class="faq-stavka">
+        <summary>Koje programske jezike trenutno najviše koristim?</summary>
+        <p>Najviše koristim C++ za vježbanje struktura podataka, klasa i logike igara, kao i Python za brze, praktične zadatke.</p>
+      </details>
+      <details class="faq-stavka">
+        <summary>Kako usklađujem fakultet, posao i dodatnu obuku?</summary>
+        <p>Prijepodne posvećujem fakultetu i obuci, poslijepodne smjenama u Arena Sportu, a večernje sate programiranju.</p>
+      </details>
+    </section>
+
+  </main>
+
+  <!-- Podnožje je identično na svakoj stranici -->
+  <footer class="glavno-podnozje">
+    <div class="podnozje-unutrasnje">
+      <p>&copy; 2026 Mirza Bijelonja • PMF UNSA</p>
+      <ul class="podnozje-linkovi">
+        <li><a href="index.html">O meni</a></li>
+        <li><a href="projekti.html">Projekti i blog</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="mailto:mirza.bijelonja@student.pmf.unsa.ba">mirza.bijelonja@student.pmf.unsa.ba</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

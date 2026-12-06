@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt i raspored | Mirza Bijelonja</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="glavno-zaglavlje">
+    <div class="zaglavlje-unutrasnje">
+      <a href="index.html" class="logo-link">Mirza Bijelonja</a>
+      <nav aria-label="Glavna navigacija">
+        <ul class="nav-lista">
+          <li><a href="index.html" class="nav-link">O meni</a></li>
+          <li><a href="projekti.html" class="nav-link">Projekti i blog</a></li>
+          <li><a href="kontakt.html" class="nav-link aktivna" aria-current="page">Kontakt i raspored</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="glavni-sadrzaj">
+
+    <!-- Tabela sa aktivnostima, vještinama i dnevnim rasporedom -->
+    <section class="sekcija">
+      <h1>Aktivnosti, vještine i dnevni raspored</h1>
+      <p>Pregled mojih svakodnevnih obaveza, tehničkih vještina i organizacije vremena tokom radnog dana.</p>
+
+      <div class="tabela-okvir">
+        <table class="podaci-tabela">
+          <caption>Dnevni raspored aktivnosti i vještina — Mirza Bijelonja</caption>
+          <thead>
+            <tr>
+              <th scope="col">Dio dana</th>
+              <th scope="col">Aktivnost</th>
+              <th scope="col">Vještine i fokus</th>
+              <th scope="col">Opis obaveza</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Jutro / Prijepodne</th>
+              <td>Učenje za školu i ispite</td>
+              <td>PMF UNSA i obuka za kotlovničko postrojenje</td>
+              <td>Predavanja, vježbe, priprema ispita i stručne literature</td>
+            </tr>
+            <tr>
+              <th scope="row">Poslijepodne</th>
+              <td>Rad u Arena Sportu</td>
+              <td>Tehnička podrška i TV grafike uživo</td>
+              <td>Priprema i kontrola grafika tokom sportskih utakmica</td>
+            </tr>
+            <tr>
+              <th scope="row">Večer</th>
+              <td>Vježbanje programiranja</td>
+              <td>C++ (klase, igre) i osnove Pythona</td>
+              <td>Razvoj igara (Šah, Tetris, XOX) i praktičnih skripti</td>
+            </tr>
+            <tr>
+              <th scope="row">Kasnije navečer</th>
+              <td>Slobodne aktivnosti</td>
+              <td>Odmor i rekreacija</td>
+              <td>Vrijeme za odmor, druženje i pripremu za naredni dan</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Kontakt forma (5 polja, 4 tipa, fieldset + legend, label, required + provjera) -->
+    <section class="sekcija">
+      <h2>Kontaktiraj me</h2>
+      <p>
+        Možeš mi poslati direktni e-mail klikom na adresu:
+        <a href="mailto:mirza.bijelonja@student.pmf.unsa.ba" class="tekst-link">mirza.bijelonja@student.pmf.unsa.ba</a>
+        ili ispuniti formu ispod.
+      </p>
+
+      <form action="#" method="post" class="kontakt-forma">
+        <fieldset>
+          <legend>Podaci za kontakt i upit</legend>
+
+          <div class="forma-red">
+            <label for="ime">Ime i prezime (obavezno):</label>
+            <input type="text" id="ime" name="ime" placeholder="Unesite vaše ime i prezime" required>
+          </div>
+
+          <div class="forma-red">
+            <label for="email">Vaša e-mail adresa (obavezno):</label>
+            <input type="email" id="email" name="email" placeholder="ime@primjer.ba" required>
+          </div>
+
+          <div class="forma-red">
+            <label for="ocjena">Ocjena portfolija (1 do 5):</label>
+            <input type="number" id="ocjena" name="ocjena" min="1" max="5" value="5">
+          </div>
+
+          <div class="forma-red">
+            <label for="razlog">Razlog javljanja:</label>
+            <select id="razlog" name="razlog">
+              <option value="praksa">Praksa ili projekat</option>
+              <option value="saradnja">Saradnja (C++ / Python)</option>
+              <option value="pitanje">Pitanje u vezi studija ili rada</option>
+            </select>
+          </div>
+
+          <div class="forma-red">
+            <label for="poruka">Poruka (obavezno):</label>
+            <textarea id="poruka" name="poruka" rows="4" placeholder="Napišite vašu poruku..." required></textarea>
+          </div>
+
+          <div class="dugmad-grupa">
+            <button type="submit" class="dugme dugme-primarno">Pošalji poruku</button>
+            <button type="reset" class="dugme dugme-sekundarno">Očisti formu</button>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+
+    <!-- Ugrađena karta PMF UNSA Sarajevo -->
+    <section class="sekcija">
+      <h2>Lokacija fakulteta — PMF UNSA Sarajevo</h2>
+      <p>Prirodno-matematički fakultet Univerziteta u Sarajevu (Zmaja od Bosne 33–35, Sarajevo).</p>
+      <div class="mapa-okvir">
+        <iframe
+          title="Mapa lokacije Prirodno-matematičkog fakulteta u Sarajevu"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=18.3915%2C43.8515%2C18.4015%2C43.8565&amp;layer=mapnik&amp;marker=43.8540%2C18.3965"
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="glavno-podnozje">
+    <div class="podnozje-unutrasnje">
+      <p>&copy; 2026 Mirza Bijelonja • PMF UNSA</p>
+      <ul class="podnozje-linkovi">
+        <li><a href="index.html">O meni</a></li>
+        <li><a href="projekti.html">Projekti i blog</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="mailto:mirza.bijelonja@student.pmf.unsa.ba">mirza.bijelonja@student.pmf.unsa.ba</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

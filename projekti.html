@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projekti i blog | Mirza Bijelonja</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="glavno-zaglavlje">
+    <div class="zaglavlje-unutrasnje">
+      <a href="index.html" class="logo-link">Mirza Bijelonja</a>
+      <nav aria-label="Glavna navigacija">
+        <ul class="nav-lista">
+          <li><a href="index.html" class="nav-link">O meni</a></li>
+          <li><a href="projekti.html" class="nav-link aktivna" aria-current="page">Projekti i blog</a></li>
+          <li><a href="kontakt.html" class="nav-link">Kontakt i raspored</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="glavni-sadrzaj">
+
+    <!-- Galerija radova: ostavljene samo igre (XOX, Šah, Tetris, Minesweeper) -->
+    <section class="sekcija">
+      <h1>Moji radovi i projekti</h1>
+      <p>Ispod se nalaze igre koje sam samostalno izradio tokom učenja programiranja u C++-u.</p>
+
+      <div class="galerija-grid">
+
+        <article class="projekat-kartica">
+          <img src="slike/xox.jpg" alt="Interfejs igre XOX križić-kružić na 3x3 mreži">
+          <div class="kartica-tekst">
+            <span class="oznaka-tehnologije">C++ • Logika</span>
+            <h2>XOX (Križić-kružić)</h2>
+            <p>Napravio Mirza Bijelonja. Igra za dva igrača u kojoj sam vježbao rad sa matricama, provjeru pobjedničkih linija i resetovanje stanja igre.</p>
+          </div>
+        </article>
+
+        <article class="projekat-kartica">
+          <img src="slike/sah.jpg" alt="Šahovska tabla 8x8 sa figurama tokom partije">
+          <div class="kartica-tekst">
+            <span class="oznaka-tehnologije">C++ • Klase (OOP)</span>
+            <h2>Šah</h2>
+            <p>Napravio Mirza Bijelonja. Složeniji projekat u C++-u zasnovan na klasama za svaku figuru, provjeri ispravnosti poteza i stanja na tabli 8x8.</p>
+          </div>
+        </article>
+
+        <article class="projekat-kartica">
+          <img src="slike/tetris.jpg" alt="Ekran igre Tetris sa padajućim blokovima i prikazom rezultata">
+          <div class="kartica-tekst">
+            <span class="oznaka-tehnologije">C++ • Petlje i mreža</span>
+            <h2>Tetris</h2>
+            <p>Napravio Mirza Bijelonja. Implementacija rotacije tetromino blokova, detekcije sudara, brisanja punih redova i praćenja rezultata i nivoa.</p>
+          </div>
+        </article>
+
+        <article class="projekat-kartica">
+          <img src="slike/minesweeper.jpg" alt="Polje igre Minesweeper sa skrivenim minama i brojevima">
+          <div class="kartica-tekst">
+            <span class="oznaka-tehnologije">C++ • Rekurzija</span>
+            <h2>Minesweeper</h2>
+            <p>Napravio Mirza Bijelonja. Klasična igra otkrivanja polja sa nasumičnim rasporedom mina i automatskim otvaranjem praznih susjednih polja.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="izvor-napomena">Izvor slika: Ilustracije interfejsa igara pripremljene i prilagođene za lični portfolio.</p>
+    </section>
+
+    <!-- Blog sekcija sa 3 objave -->
+    <section class="sekcija">
+      <h2>Moj blog i iskustva</h2>
+
+      <article class="blog-objava">
+        <h3>1. Između fakulteta i kotlovnice: kako spajam teoriju i praksu</h3>
+        <p class="blog-datum">Objavljeno: 15. novembar 2026.</p>
+        <p>
+          Studiranje na Prirodno-matematičkom fakultetu u Sarajevu daje mi širinu u razumijevanju algoritama, matematike i načina na koji računari rješavaju probleme. Međutim, oduvijek sam želio imati i konkretno, zanatsko-tehničko znanje u rukama. Zato sam naknadno završio školu i upisao obuku za rukovodioca kotlovničkog postrojenja. Oba područja zahtijevaju preciznost, poštovanje procedura i razumijevanje sistema kao cjeline.
+        </p>
+      </article>
+
+      <article class="blog-objava">
+        <h3>2. Rad u Arena Sportu: tehnička podrška za grafike tokom utakmica</h3>
+        <p class="blog-datum">Objavljeno: 28. novembar 2026.</p>
+        <p>
+          Rad u tehničkoj podršci u Arena Sportu oko grafika u toku utakmica naučio me kako izgleda rad u realnom vremenu kada gledaoci prate svaki detalj na ekranu. Prije i tokom prenosa potrebno je provjeriti ispravnost podataka, rezultata, sastava ekipa i pravovremeno reagovati na svaku promjenu na terenu. Taj osjećaj odgovornosti i smirenosti pod pritiskom direktno mi pomaže i kada tražim greške u kodu ili spremam ispite.
+        </p>
+      </article>
+
+      <article class="blog-objava">
+        <h3>3. Od prvog XOX-a do Šaha i Tetrisa u C++-u</h3>
+        <p class="blog-datum">Objavljeno: 5. decembar 2026.</p>
+        <p>
+          Najbolji način da zaista shvatim programiranje bio je kroz pravljenje igara. Krenuo sam od jednostavnog XOX-a gdje sam učio uslove i nizove, zatim prešao na Tetris i Minesweeper, a najveći izazov mi je bio Šah u C++-u. Kroz šah sam prvi put osjetio pravu korist klasa i podjele programa na logičke cjeline, dok mi osnove Pythona danas služe da brže riješim praktične zadatke iz svakodnevnice.
+        </p>
+      </article>
+
+      <div class="dugmad-grupa">
+        <a href="index.html" class="dugme dugme-sekundarno">Nazad na O meni</a>
+        <a href="kontakt.html" class="dugme dugme-primarno">Idi na kontakt i raspored</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="glavno-podnozje">
+    <div class="podnozje-unutrasnje">
+      <p>&copy; 2026 Mirza Bijelonja • PMF UNSA</p>
+      <ul class="podnozje-linkovi">
+        <li><a href="index.html">O meni</a></li>
+        <li><a href="projekti.html">Projekti i blog</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="mailto:mirza.bijelonja@student.pmf.unsa.ba">mirza.bijelonja@student.pmf.unsa.ba</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
